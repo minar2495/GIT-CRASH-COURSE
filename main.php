@@ -1,1 +1,1 @@
-hello minar
+hello, world!
