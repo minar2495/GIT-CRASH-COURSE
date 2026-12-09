@@ -1,3 +1,1 @@
-<?php
-echo "Git Tutorial"; 
-?>
+hello minar
